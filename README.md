@@ -1,5 +1,5 @@
 <div align="center">
 
-### Getting used to the compile loop
+### In the compile loop
 
 </div>
